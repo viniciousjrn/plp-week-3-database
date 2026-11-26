@@ -1,0 +1,5 @@
+INSERT INTO student (id, fullName, age)
+VALUES
+    (1, 'Amina Kamau', 19),
+    (2, 'Brian Ochieng', 18),
+    (3, 'Faith Wanjiku', 21);
